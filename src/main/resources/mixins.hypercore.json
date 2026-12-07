@@ -1,0 +1,32 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.hypercore.mixin",
+  "refmap": "mixins.hypercore.refmap.json",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "MixinWorldEntityCulling",
+    "MixinEntityAITasks",
+    "MixinPathNavigate",
+    "MixinEntityCollisionCap",
+    "MixinEntityLookHelper",
+    "MixinEntityItemMerge",
+    "MixinCraftingManager",
+    "MixinChunkProviderServer",
+    "MixinChunkLightCache",
+    "MixinWorldLightTweaks",
+    "MixinMathHelper"
+  ],
+  "client": [
+    "MixinMinecraftFpsBoost",
+    "MixinRenderGlobal",
+    "MixinRenderShadowCull",
+    "MixinChunkRenderDispatcher",
+    "MixinParticleManager",
+    "MixinTextureMap",
+    "MixinGuiAdvancements"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

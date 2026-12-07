@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "hypercore",
+    "name": "HyperCore Ultra",
+    "description": "v8.5.6 OptiFine-Replacement & Modern Optimization Suite for Minecraft 1.12.2 (inspired by Sodium, Embeddium, ModernFix, ImmediatelyFast & FerriteCore): Chunk VBO Pacing, FastWorkbench Recipe Cache, Built-in Smooth Zoom, Quad/String RAM Deduplication, Adaptive 20-TPS Guard, Daily Mob IQ + Squad AI, Structure Loot, Farming & 12-Modpack Compat.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "https://github.com/hypercore/hypercore-1.12.2",
+    "updateUrl": "",
+    "authorList": ["HyperCore"],
+    "credits": "Built for Minecraft 1.12.2 Forge + SpongePowered Mixin",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]

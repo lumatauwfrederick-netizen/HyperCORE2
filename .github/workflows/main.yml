@@ -1,1 +1,19 @@
-
+name: Build HyperCore Ultra 1.12.2 JAR
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '8'
+      - uses: gradle/actions/setup-gradle@v3
+        with:
+          gradle-version: '4.10.3'
+      - run: gradle setupDecompWorkspace build --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HyperCore-1.12.2-8.5.6-JAR
+          path: build/libs/HyperCore-1.12.2-8.5.6.jar
